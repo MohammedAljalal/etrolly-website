@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8" />
+<script>
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  window.scrollTo(0, 0);
+</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="E-Trolley — Launch your online store in less than a minute. No technical skills required." />
+  <title>E-Trolley | Create Your Online Store</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/steps.css" />
+  <link rel="stylesheet" href="css/features.css" />
+  <link rel="stylesheet" href="css/services.css" />
+  <link rel="stylesheet" href="css/clients.css" />
+  <link rel="stylesheet" href="css/designs-footer.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="stylesheet" href="css/reveal-footer.css" />
+</head>
+
+<body>
+
+  <div class="main-wrapper">
+
+    <div class="page-bg-gradient" aria-hidden="true"></div>
+
+
+    <nav id="main-navbar" role="navigation" aria-label="Main navigation">
+      <div class="nav-inner">
+
+        <!-- ── LOGO ── -->
+        <a href="index.html" class="nav-logo" aria-label="E-Trolley – Home">
+          <img src="assets/images/logo-navbar.png" alt="E-Trolley" class="nav-logo-img" />
+        </a>
+
+        <!-- ── NAV LINKS ── -->
+        <ul class="navbar-links" role="list">
+          <li>
+            <a href="index.html" class="active" id="nav-home">Home</a>
+          </li>
+          <li>
+            <a href="#services" id="nav-services">Services</a>
+          </li>
+          <li>
+            <a href="#prices" id="nav-prices">Prices</a>
+          </li>
+          <li class="has-submenu">
+            <a href="#about" id="nav-about">
+              About Us
+              <span class="nav-chevron" aria-hidden="true">
+                <svg width="10" height="6" viewBox="0 0 10 6" fill="none">
+                  <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </span>
+            </a>
+            <ul class="nav-dropdown" role="list">
+              <li><a href="#">Our Story</a></li>
+              <li><a href="#">Our Team</a></li>
+              <li><a href="#">Our Clients</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="#contact" id="nav-contact">Contact Us</a>
+          </li>
+        </ul>
+
+        <!-- ── RIGHT ACTIONS ── -->
+        <div class="nav-actions">
+
+          <!-- Language -->
+          <button class="lang-switcher" id="lang-desktop" aria-label="Switch language">
+            <span class="lang-icon" aria-hidden="true" style="margin-right: 4px; display: flex; align-items: center;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="2" y1="12" x2="22" y2="12" />
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+              </svg>
+            </span>
+            <span class="lang-text">English</span>
+            <span class="lang-chevron" aria-hidden="true">
+              <svg width="10" height="6" viewBox="0 0 10 6" fill="none">
+                <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </span>
+          </button>
+
+          <!-- Phone block -->
+          <div class="nav-phone" aria-label="Call us">
+            <div class="nav-phone-icon" aria-hidden="true">
+              <img src="assets/images/call.png " width="18" height="18" alt="" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:#316c6b">
+            </div>
+            <div class="nav-phone-info">
+              <span class="nav-phone-label">Call us at:</span>
+              <span class="nav-phone-number">(+974)50988700</span>
+            </div>
+          </div>
+
+          <!-- Create a store CTA -->
+          <a href="#" class="btn-create-store" id="cta-create-store">
+            Create a store
+          </a>
+
+        </div>
+
+        <!-- ── HAMBURGER (mobile only) ── -->
+        <button id="hamburger-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+    </nav>
+
+
+    <div id="mobile-overlay" aria-hidden="true"></div>
+
+    <aside id="mobile-menu" role="dialog" aria-modal="true" aria-label="Navigation menu">
+
+      <div class="mobile-menu-header">
+        <a href="index.html" class="mobile-menu-logo" aria-label="E-Trolley">
+          <img src="assets/images/logo-navbar.png" alt="E-Trolley" class="nav-logo-img" />
+        </a>
+        <button id="mobile-close-btn" aria-label="Close navigation menu">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M1 1l14 14M15 1L1 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+
+      <ul class="mobile-nav-links" role="list">
+        <li><a href="index.html" class="active" id="mob-home">Home</a></li>
+        <li><a href="#services" id="mob-services">Services</a></li>
+        <li><a href="#prices" id="mob-prices">Prices</a></li>
+        <li class="has-submenu">
+          <a href="#" id="mob-about">
+            About Us
+            <span class="chevron" aria-hidden="true">
+              <svg width="10" height="6" viewBox="0 0 10 6" fill="none">
+                <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </span>
+          </a>
+          <ul class="mobile-submenu" role="list">
+            <li><a href="#">Our Story</a></li>
+            <li><a href="#">Our Team</a></li>
+            <li><a href="#">Our Clients</a></li>
+          </ul>
+        </li>
+        <li><a href="#contact" id="mob-contact">Contact Us</a></li>
+      </ul>
+
+      <div class="mobile-phone">
+        <div class="nav-phone-icon" aria-hidden="true">
+          <img src="assets/images/call.png " width="18" height="18" alt="" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:#316c6b">
+        </div>
+        <div class="nav-phone-info" style="display:flex!important">
+          <span class="nav-phone-label">Call us at:</span>
+          <span class="nav-phone-number">(+974)50988700</span>
+        </div>
+      </div>
+
+      <div class="mobile-menu-footer">
+        <button class="lang-switcher" id="lang-mobile" aria-label="Switch language">
+          <span class="lang-icon" aria-hidden="true" style="margin-right: 6px;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <line x1="2" y1="12" x2="22" y2="12" />
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+            </svg>
+          </span>
+          <span class="lang-text">English</span>
+          <svg width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </button>
+        <a href="#" class="btn-create-store" id="mob-cta">Create a store</a>
+      </div>
+
+    </aside>
+
+
+    <main>
+      <section id="hero" class="hero-section">
+        <div class="hero-watermark-text" aria-hidden="true">E-Trolley</div>
+
+        <div class="hero-property-watermark">
+          <img src="assets/icon/Property.svg" alt="" aria-hidden="true" />
+        </div>
+
+        <div class="hero-container">
+
+          <div class="hero-left-sidebar">
+            <div class="hero-qr-card">
+              <img src="assets/images/qrcode.png" alt="Scan QR Code" class="qr-code-img" />
+
+            </div>
+
+            <div class="hero-video-link">
+              <div aria-hidden="true">
+                <img src="assets/icon/grommet-icons_validate.svg" style="width:22px;height:38px;" alt=""
+                  aria-hidden="true" />
+              </div>
+              <p>Watch a video on how to launch your store in less than a minute.</p>
+            </div>
+          </div>
+
+          <div class="hero-content">
+            <h1 class="hero-title">Your store will be<br>ready in no more<br>than a minute.</h1>
+            <a href="#" class="btn-build-store">Build your store now</a>
+
+            <div class="hero-tablet-actions">
+              <div class="hero-qr-card-tablet">
+                <img src="assets/images/qrcode.png" alt="Scan QR Code" class="qr-code-img" />
+                <div class="qr-certification-strip">
+                  <span class="qr-cert-label">certified by</span>
+                  <span class="qr-cert-divider">|</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-label="Verified">
+                    <circle cx="12" cy="12" r="10" fill="#1D5C4D" />
+                    <path d="M8 12l3 3 5-5" stroke="white" stroke-width="1.8" stroke-linecap="round"
+                      stroke-linejoin="round" />
+                  </svg>
+                  <span class="qr-cert-name">THEQA</span>
+                </div>
+              </div>
+
+              <div class="hero-socials-tablet">
+                <span class="social-label-tab">Follow Us</span>
+                <a href="#" class="social-icon fb" aria-label="Facebook"><svg width="14" height="14" viewBox="0 0 24 24"
+                    fill="currentColor">
+                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                  </svg></a>
+                <a href="#" class="social-icon tw" aria-label="X (Twitter)"><svg width="14" height="14"
+                    viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.745l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                  </svg></a>
+                <a href="#" class="social-icon ig" aria-label="Instagram"><svg width="14" height="14"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                  </svg></a>
+                <a href="#" class="social-icon in" aria-label="LinkedIn"><svg width="14" height="14" viewBox="0 0 24 24"
+                    fill="currentColor">
+                    <path
+                      d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z" />
+                    <circle cx="4" cy="4" r="2" />
+                  </svg></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Laptop illustration -->
+          <div class="hero-image">
+            <img src="assets/images/labtob-and-onlinebage.png" alt="Laptop showing E-Trolley online store" />
+          </div>
+
+          <!-- Far Right: Floating Social Icons -->
+          <div class="hero-socials">
+            <div class="social-label">Follow</div>
+            <a href="#" class="social-icon fb" aria-label="Facebook">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+              </svg>
+            </a>
+            <a href="#" class="social-icon tw" aria-label="X (Twitter)">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.745l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+              </svg>
+            </a>
+            <a href="#" class="social-icon ig" aria-label="Instagram">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+            </a>
+            <a href="#" class="social-icon in" aria-label="LinkedIn">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+            </a>
+          </div>
+
+        </div>
+      </section>
+
+
+
+      <section class="steps-section">
+        <div class="steps-container">
+
+          <div class="section-headerstep">
+            <div class="section-subtitlestep"> Build a store</div>
+
+            <h2 class="section-title">Our<br>Creative Steps</h2>
+          </div>
+
+          <!-- Grid wrapper for the circle positioning -->
+          <div class="steps-grid-wrapper">
+            <div class="steps-grid">
+
+              <!-- Step 1 -->
+              <div class="step-card">
+                <div class="step-header">
+                  <div class="step-icon">
+                    <img src="assets/icon/ourcreativestepone.svg" alt="Step 1 icon" />
+                  </div>
+                  <div class="step-number">01</div>
+                </div>
+                <p class="step-desc">Select the package that matches your needs</p>
+              </div>
+
+              <!-- Step 2 -->
+              <div class="step-card">
+                <div class="step-header">
+                  <div class="step-icon">
+                    <img src="assets/icon/ourcreativesteptow.svg" alt="Step 2 icon" />
+                  </div>
+                  <div class="step-number">02</div>
+                </div>
+                <p class="step-desc">Pick a design that is in line with your brand.</p>
+              </div>
+
+              <!-- Step 3 -->
+              <div class="step-card step-card-three">
+                <div class="step-header">
+                  <div class="step-icon">
+                    <img src="assets/icon/ourcreativestepthree.svg" alt="Step 3 icon" />
+                  </div>
+                  <div class="step-number">03</div>
+                </div>
+                <p class="step-desc">Enter your store details and finalize the payment process.</p>
+              </div>
+
+              <!-- Step 4 -->
+              <div class="step-card">
+                <div class="step-header">
+                  <div class="step-icon">
+                    <img src="assets/icon/ourcreativestepfoure.svg" alt="Step 4 icon" />
+                  </div>
+                  <div class="step-number">04</div>
+                </div>
+                <p class="step-desc">Now that your store is ready for sale, add your products</p>
+              </div>
+
+            </div>
+
+            <div class="start-now-circle-wrapper" aria-hidden="true">
+              <div class="start-now-circle">
+                Let's<br>Start<br>Now!
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+
+      <section class="features-section">
+        <div class="features-container">
+
+
+
+          <div class="feature-layout">
+            <!-- Left Image -->
+            <div class="feature-image">
+              <img src="assets/images/notechicalskillsrequired.png" alt="What Make Us Different Illustration" />
+            </div>
+
+            <!-- Feature Cards -->
+            <div class="feature-cards-wrapper">
+              <!-- Card 1 -->
+              <div class="feature-card">
+                <div class="feature-card-footer">
+                  <p class="feature-card-desc">
+                    Simple or Professional? Choose the plan that best suits your business, based on the level of
+                    features
+                    you require, then browse the ready-made designs and choose the one that suits you. All designs are
+                    available to all users at no additional charge. Or request your own custom design. Fill out the
+                    basic
+                    information and complete the payment in a quick and secure manner.
+                  </p>
+                </div>
+              </div>
+
+
+            </div>
+          </div>
+
+
+      </section>
+      <!-- Decorative carts -->
+      <section style="background-color: white;">
+        <div class="section-header">
+          <div class="section-subtitle">Our Services</div>
+          <h2 class="section-title">What Make Us Different?</h2>
+        </div>
+
+        <!-- ── cards ── -->
+        <section class="different-section">
+
+          <!-- Card 1 — image LEFT, content RIGHT -->
+          <div class="different-container">
+            <div class="different-image-card">
+              <!-- replace src with your real image -->
+              <img src="assets/images/diffrent-2.png" alt="Feature 01">
+            </div>
+            <div class="different-content-card">
+              <h3 class="different-title">Easy online store with your brand name</h3>
+              <div class="different-footer">
+                <span class="different-number">01</span>
+                <p class="different-description">Get your business name up and running right away, without any
+                  complexity or technical expertise.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 1 — image LEFT, content RIGHT -->
+          <div class="different-container">
+            <div class="different-image-card">
+              <img src="assets/images/diffrent-2.png" alt="Feature 01">
+            </div>
+            <div class="different-content-card">
+              <h3 class="different-title">Easy online store with your brand name</h3>
+              <div class="different-footer">
+                <span class="different-number">01</span>
+                <p class="different-description">Get your business name up and running right away, without any
+                  complexity or technical expertise.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 1 — image LEFT, content RIGHT -->
+          <div class="different-container">
+            <div class="different-image-card">
+              <img src="assets/images/diffrent-2.png" alt="Feature 01">
+            </div>
+            <div class="different-content-card">
+              <h3 class="different-title">Easy online store with your brand name</h3>
+              <div class="different-footer">
+                <span class="different-number">01</span>
+                <p class="different-description">Get your business name up and running right away, without any
+                  complexity or technical expertise.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 1 — image LEFT, content RIGHT -->
+          <div class="different-container">
+            <div class="different-image-card">
+              <img src="assets/images/diffrent-2.png" alt="Feature 01">
+            </div>
+            <div class="different-content-card">
+              <h3 class="different-title">Easy online store with your brand name</h3>
+              <div class="different-footer">
+                <span class="different-number">01</span>
+                <p class="different-description">Get your business name up and running right away, without any
+                  complexity or technical expertise.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 1 — image LEFT, content RIGHT -->
+          <div class="different-container">
+            <div class="different-image-card">
+              <img src="assets/images/diffrent-2.png" alt="Feature 01">
+            </div>
+            <div class="different-content-card">
+              <h3 class="different-title">Easy online store with your brand name</h3>
+              <div class="different-footer">
+                <span class="different-number">01</span>
+                <p class="different-description">Get your business name up and running right away, without any
+                  complexity or technical expertise.</p>
+              </div>
+            </div>
+          </div>
+
+
+
+
+
+        </section>
+      </section>
+
+
+
+
+      <section class="services-section" id="services">
+
+        <div class="services-logo-wrap" aria-hidden="true">
+          <img src="assets/images/logo-combined-transparent.png" class="logo-combined" alt="" />
+        </div>
+
+        <div class="services-container">
+
+          <!-- HEADER -->
+          <div class="services-header">
+            <div class="services-header-left">
+              <div class="section-subtitlesevices">App market</div>
+              <h2 class="section-title">Services we provide</h2>
+            </div>
+            <div class="services-header-right">
+              <p>Our support services are available in this section to help you integrate the work of your store and
+                find everything you need in one place.</p>
+              <div class="services-pagination" id="services-pag">1/4</div>
+            </div>
+          </div>
+
+          <!-- CARDS -->
+          <div class="services-slider-wrapper">
+            <div class="services-grid" id="services-grid">
+
+              <!-- Card 1 -->
+              <div class="service-card">
+                <div class="service-img">
+                  <img src="assets/images/Services1.png" alt="Marketing" />
+                </div>
+                <div class="service-content">
+                  <h3 class="service-title">Marketing</h3>
+                  <p class="service-desc">Grow your store's reach with powerful marketing tools tailored for e-commerce
+                    success.</p>
+                  <a href="#" class="btn-service">Learn More</a>
+                </div>
+              </div>
+
+              <!-- Card 2 -->
+              <div class="service-card">
+                <div class="service-img">
+                  <img src="assets/images/Services2.png" alt="Photography" />
+                </div>
+                <div class="service-content">
+                  <h3 class="service-title">Photography</h3>
+                  <p class="service-desc">Showcase your products with professional photography services that drive
+                    conversions.</p>
+                  <a href="#" class="btn-service">Learn More</a>
+                </div>
+              </div>
+
+              <!-- Card 3 -->
+              <div class="service-card">
+                <div class="service-img">
+                  <img src="assets/images/Services3.png" alt="Support" />
+                </div>
+                <div class="service-content">
+                  <h3 class="service-title">Support</h3>
+                  <p class="service-desc">Dedicated support team ready to help you manage and grow your online store.
+                  </p>
+                  <a href="#" class="btn-service">Learn More</a>
+                </div>
+              </div>
+
+              <!-- Card 4 -->
+              <div class="service-card">
+                <div class="service-img">
+                  <img src="assets/images/Services4.png" alt="Social Media" />
+                </div>
+                <div class="service-content">
+                  <h3 class="service-title">Social Media</h3>
+                  <p class="service-desc">Boost your brand presence across all social media platforms with targeted
+                    campaigns.</p>
+                  <a href="#" class="btn-service">Learn More</a>
+                </div>
+              </div>
+
+              <!-- Card 5 (extra — slides in after) -->
+              <div class="service-card">
+                <div class="service-img">
+                  <img src="assets/images/Services1.png" alt="Analytics" />
+                </div>
+                <div class="service-content">
+                  <h3 class="service-title">Analytics</h3>
+                  <p class="service-desc">Understand your customers and grow smarter with real-time store analytics and
+                    reports.</p>
+                  <a href="#" class="btn-service">Learn More</a>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <div class="services-slider-controls">
+            <button class="slider-nav-btn" id="services-prev" aria-label="Previous">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M15 18l-6-6 6-6" />
+              </svg>
+            </button>
+            <span class="slider-pagination-text" id="services-counter">1 / 4</span>
+            <button class="slider-nav-btn" id="services-next" aria-label="Next">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M9 18l6-6-6-6" />
+              </svg>
+            </button>
+          </div>
+
+        </div>
+      </section>
+
+
+      <section class="clients-section">
+        <div class="clients-container">
+
+          <div class="clients-header">
+            <div class="clients-header-left">
+              <div class="section-subtitle">Success stories</div>
+              <h2 class="section-title">Our Renowned Clients</h2>
+            </div>
+            <div class="clients-header-center">
+              <p>Join the list of more than 500 brands that rely on E-trolley</p>
+            </div>
+            <div class="clients-nav">
+              <button class="client-nav-btn" id="clients-prev" aria-label="Previous">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 18l-6-6 6-6" />
+                </svg>
+              </button>
+              <button class="client-nav-btn" id="clients-next" aria-label="Next">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M9 18l6-6-6-6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="clients-col-labels">
+            <span>Store Name</span>
+            <span>Store Name</span>
+            <span>Store Name</span>
+            <span>Store Name</span>
+            <span>Store Name</span>
+          </div>
+
+          <div class="clients-slider-wrapper">
+            <div class="clients-grid" id="clients-grid">
+              <div class="client-card">
+                <div class="client-logo"><img src="assets/images/OurRenownedClients4.png" alt="Gazal" /></div>
+              </div>
+              <div class="client-card">
+                <div class="client-logo"><img src="assets/images/OurRenownedClients3.png" alt="Urban" /></div>
+              </div>
+              <div class="client-card">
+                <div class="client-logo"><img src="assets/images/OurRenownedClients2.png" alt="Yarnista" /></div>
+              </div>
+              <div class="client-card">
+                <div class="client-logo"><img src="assets/images/OurRenownedClients1.png" alt="Tokyo" /></div>
+              </div>
+              <div class="client-card">
+                <div class="client-logo"><img src="assets/images/OurRenownedClients4.png" alt="Collection" /></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="partners-strip">
+            <h3 class="partners-title">Our Partners</h3>
+            <div class="partners-logos">
+              <img src="assets/images/OurPartners1.png" alt="Partner 1" />
+              <img src="assets/images/OurPartners2.png" alt="Partner 2" />
+              <img src="assets/images/OurPartners3.png" alt="Partner 3" />
+              <img src="assets/images/OurPartners4.png" alt="Partner 4" />
+              <img src="assets/images/OurPartners5.png" alt="Partner 5" />
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+
+      <section class="designs-section">
+        <img src="assets/images/logo-part-tow.png" alt="" class="designs-watermark" aria-hidden="true" />
+        <div class="designs-container">
+
+          <div class="designs-header">
+            <div class="designs-header-left">
+              <div class="section-subtitle">Select one</div>
+              <h2 class="section-title">Distinctive Designs</h2>
+            </div>
+            <div class="clients-nav">
+              <button class="client-nav-btn" id="designs-prev" aria-label="Previous">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 18l-6-6 6-6" />
+                </svg>
+              </button>
+              <button class="client-nav-btn" id="designs-next" aria-label="Next">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M9 18l6-6-6-6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="designs-grid" id="designs-grid">
+            <div class="design-card">
+              <h3 class="design-title">Health &amp; Beauty</h3>
+              <div class="design-icon-wrap"><img src="assets/images/HealthBeauty.png" alt="Health &amp; Beauty" /></div>
+            </div>
+            <div class="design-card">
+              <h3 class="design-title">Perfumes</h3>
+              <div class="design-icon-wrap"><img src="assets/images/Perfumes.png" alt="Perfumes" /></div>
+            </div>
+            <div class="design-card">
+              <h3 class="design-title">Electronics</h3>
+              <div class="design-icon-wrap"><img src="assets/images/Electronics.png" alt="Electronics" /></div>
+            </div>
+            <div class="design-card">
+              <h3 class="design-title">Flowers</h3>
+              <div class="design-icon-wrap"><img src="assets/images/Flowers.png" alt="Flowers" /></div>
+            </div>
+            <div class="design-card">
+              <h3 class="design-title">Outfits</h3>
+              <div class="design-icon-wrap"><img src="assets/images/Outfits.png" alt="Outfits" /></div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <div class="page-bg">
+      <div class="footer-widget-wrapper">
+
+        <div class="support-widget">
+
+          <!-- Left -->
+          <div class="support-text">
+
+            <div class="section-subtitle">
+              <span class="sub-dot"></span>
+              <span class="sub-line"></span>
+              <span class="sub-text">Support &amp; Help</span>
+            </div>
+
+            <h3>
+              Are you in need of assistance<br>
+              or have a question?
+            </h3>
+
+          </div>
+
+          <!-- Right -->
+          <div class="support-actions">
+
+            <!-- WhatsApp -->
+            <a href="#" class="support-btn wa">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347" />
+              </svg>
+            </a>
+
+            <!-- Phone -->
+            <a href="tel:+97450988700" class="support-btn ph">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+              </svg>
+            </a>
+
+            <!-- Gmail -->
+            <a href="mailto:info@etrolley.com" class="support-btn em">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none">
+                <path d="M2.531 6.55A3.498 3.498 0 0 1 5.626 5h12.748c1.238 0 2.327.643 2.955 1.624L12 13.5 2.531 6.55Z"
+                  fill="#EA4335" />
+                <path d="M21.329 6.624A3.497 3.497 0 0 1 22 8.5v7A3.5 3.5 0 0 1 18.5 19H17v-7.138l4.329-5.238Z"
+                  fill="#FBBC04" />
+                <path d="M2.671 6.624A3.497 3.497 0 0 0 2 8.5v7A3.5 3.5 0 0 0 5.5 19H7v-7.138L2.671 6.624Z"
+                  fill="#4285F4" />
+                <path d="M7 11.862V19h10v-7.138L12 15.5 7 11.862Z" fill="#34A853" />
+              </svg>
+            </a>
+
+          </div>
+
+          <!-- Decorative Logo -->
+          <div class="widget-logo">
+            <img src="assets/images/logo-part-tow.png" class="logo-dark" alt="">
+            <img src="assets/images/logo-part-one.png" class="logo-light" alt="">
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <footer class="reveal-footer" role="contentinfo" aria-label="Site footer">
+
+    <div class="footer-body">
+      <div class="footer-container">
+        <div class="footer-top">
+
+          <!-- Col 1: Logo -->
+          <div class="footer-logo-col">
+            <div class="footer-logo">
+              <a href="#">
+                <img src="assets/images/Etrolley.png" alt="E-Trolley">
+              </a>
+            </div>
+          </div>
+
+          <!-- Col 2: Quick Links + Social -->
+          <div class="footer-links-col">
+            <h4 class="footer-heading">Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="#" class="active">Terms &amp; Conditions</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+            </ul>
+            <h4 class="footer-heading social-heading">Social</h4>
+            <div class="footer-socials">
+              <!-- Instagram -->
+              <a href="#" aria-label="Instagram">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="20" rx="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                </svg>
+              </a>
+              <!-- Facebook -->
+              <a href="#" aria-label="Facebook">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                </svg>
+              </a>
+              <!-- YouTube -->
+              <a href="#" aria-label="YouTube">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.54C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z" />
+                  <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white" />
+                </svg>
+              </a>
+              <!-- TikTok -->
+              <a href="#" aria-label="TikTok">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.32 6.32 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Col 3: Site Map -->
+          <div class="footer-sitemap-col">
+            <h4 class="footer-heading">Site Map</h4>
+            <ul class="footer-links">
+              <li><a href="#" class="active">Home</a></li>
+              <li><a href="#">Services</a></li>
+              <li><a href="#">Prices</a></li>
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <!-- Col 4: Keep in touch -->
+          <div class="footer-contact-col">
+            <h4 class="footer-heading">Let's keep in touch</h4>
+
+            <!-- Phone -->
+            <div class="footer-contact-item">
+              <div class="contact-icon-circle">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#316c6b" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+              </div>
+              <span style="padding-top:4px">(+974)50988700</span>
+            </div>
+
+            <!-- Email -->
+            <div class="footer-contact-item">
+              <div class="contact-icon-circle">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#316c6b" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </div>
+              <div style="padding-top:2px">
+                <a href="mailto:info@etrolley.net">info@etrolley.net</a>
+                <a href="mailto:sales@etrolley.net">sales@etrolley.net</a>
+              </div>
+            </div>
+
+            <!-- Location -->
+            <div class="footer-contact-item">
+              <div class="contact-icon-circle">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#316c6b" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <span style="padding-top:4px">Qatar - Doha - Khalifa City</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+    <div class="footer-book-bar">
+
+      <a href="#" class="footer-book-bar__inner" id="cta-build-store-footer">
+        <span class="footer-book-bar__text"> Build Your Store Now</span>
+
+      </a>
+    </div>
+    <div class="footer-copyright">
+      <span>© 2025 E-trolley All Rights Reserved</span>
+      <div class="copyright-right">
+        <a href="#">Privacy Policy</a>
+        <span class="copyright-sep">/</span>
+        <a href="#">Terms &amp; Condition</a>
+      </div>
+    </div>
+
+
+  </footer>
+
+  <script src="js/navbar.js"></script>
+  <script src="js/sliders.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/different-animations.js"></script>
+  <script src="js/services-animation.js"></script>
+  <script src="js/reveal-footer.js"></script>
+</body>
+
+</html>
